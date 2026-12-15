@@ -1,170 +1,78 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>COSCO Cafe | Coffee. Soda. Cookies.</title>
-    <meta
-      name="description"
-      content="COSCO Cafe is an online-first Seoul cafe for crafted coffee, bright soda, and fresh-baked cookies."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#" aria-label="COSCO Cafe home">
-        <span class="brand-mark" aria-hidden="true">
-          <span class="mark-letter">C</span>
-          <span class="mark-dot dot-coffee"></span>
-          <span class="mark-dot dot-soda"></span>
-          <span class="mark-dot dot-cookie"></span>
-        </span>
-        <span class="brand-wordmark">
-          <span class="brand-name">COSCO</span>
-          <span class="brand-sub">Cafe</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#menu">Menu</a>
-        <a href="#story">Seoul</a>
-        <a href="#order">Order</a>
-      </nav>
-      <a class="nav-action" href="#order">Shop now</a>
-    </header>
-
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="assets/cosco-hero.png"
-          alt="Iced coffee, craft sodas, and cookies on a warm cafe counter"
-        />
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p class="eyebrow">Online-first cafe · Seoul</p>
-          <h1 id="hero-title">COSCO<br />Cafe</h1>
-          <p class="tagline">Coffee. Soda. Cookies.</p>
-          <p class="hero-copy">
-            Sip, fizz, bite. A polished Seoul cafe box for slow mornings, desk
-            breaks, and after-dinner cravings.
-          </p>
-          <div class="hero-actions" aria-label="Hero actions">
-            <a class="button primary" href="#order">Build a box</a>
-            <a class="button secondary" href="#menu">See menu</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="ticker" aria-label="Cafe highlights">
-        <span>Fresh-baked daily</span>
-        <span>Small-batch sodas</span>
-        <span>Seoul same-day drops</span>
-        <span>Gift-ready packaging</span>
-      </section>
-
-      <section class="menu-section" id="menu" aria-labelledby="menu-title">
-        <div class="section-intro">
-          <p class="eyebrow">The COSCO trio</p>
-          <h2 id="menu-title">A cafe rhythm built for the cart.</h2>
-          <p>
-            Choose a balanced set or mix the core pieces one by one. Everything
-            is photographed, packed, and delivered with the same calm detail.
-          </p>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card coffee">
-            <p class="menu-kicker">01 · Coffee</p>
-            <h3>Signature Cold Coffee</h3>
-            <p>
-              Espresso depth, soft cream notes, and a clean finish made for ice.
-            </p>
-            <span>from ₩5,800</span>
-          </article>
-          <article class="menu-card soda">
-            <p class="menu-kicker">02 · Soda</p>
-            <h3>Botanical Soda</h3>
-            <p>
-              Bright bubbles in soft blue, green, and cola-red seasonal flavors.
-            </p>
-            <span>from ₩6,200</span>
-          </article>
-          <article class="menu-card cookie">
-            <p class="menu-kicker">03 · Cookies</p>
-            <h3>Chunk Cookies</h3>
-            <p>
-              Thick-baked cookies with crisp edges, dense centers, and deep
-              chocolate.
-            </p>
-            <span>from ₩4,400</span>
-          </article>
-        </div>
-      </section>
-
-      <section class="shop-band" id="order" aria-labelledby="order-title">
-        <div class="shop-copy">
-          <p class="eyebrow">COSCO.kr preview</p>
-          <h2 id="order-title">Build your Seoul cafe box.</h2>
-          <p>
-            Start with coffee, add fizz, finish with cookies. Every order is
-            styled like a tiny cafe counter arriving at your door.
-          </p>
-        </div>
-        <form class="order-panel" aria-label="Cafe box builder">
-          <label>
-            Coffee
-            <select>
-              <option>Cold coffee · 2 cups</option>
-              <option>Cold coffee · 4 cups</option>
-              <option>Skip coffee</option>
-            </select>
-          </label>
-          <label>
-            Soda
-            <select>
-              <option>Blue botanical + cola berry</option>
-              <option>Soft green citrus + cola berry</option>
-              <option>Skip soda</option>
-            </select>
-          </label>
-          <label>
-            Cookies
-            <select>
-              <option>Chocolate chunk · 4 pack</option>
-              <option>Double cacao · 4 pack</option>
-              <option>Mixed · 6 pack</option>
-            </select>
-          </label>
-          <button type="button">Add set · ₩29,000</button>
-        </form>
-      </section>
-
-      <section class="story-section" id="story" aria-labelledby="story-title">
-        <div class="story-stat">
-          <span>11:00</span>
-          <p>Daily online drop opens for Seoul delivery.</p>
-        </div>
-        <div class="story-copy">
-          <p class="eyebrow">Subtle by design</p>
-          <h2 id="story-title">Premium without the noise.</h2>
-          <p>
-            COSCO keeps the feeling quiet: cream surfaces, espresso shadows,
-            cookie warmth, and a few soda-bright accents. The result is a brand
-            that feels trendy without chasing glitter.
-          </p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span>COSCO Cafe</span>
-      <span>Coffee. Soda. Cookies.</span>
-      <a href="mailto:hello@cosco.kr">hello@cosco.kr</a>
-    </footer>
-  </body>
-</html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffdf42">
+<title>COSCO.KR — Coffee. Soda. Cookie.</title>
+<meta name="description" content="오전 9시 드립백 커피, 오후 3시 사과 소다와 초코 쿠키. 충주 직장인을 위한 COSCO 팀 간식 박스 미리보기.">
+<meta property="og:site_name" content="COSCO.KR"><meta property="og:title" content="Coffee. Soda. Cookie.">
+<meta property="og:description" content="충주 팀 간식 박스 • 한 박스에 두 번의 휴식. 우리 팀을 위한 오후 3시 초대장을 만들어 보세요.">
+<meta property="og:url" content="https://cosco.kr/"><meta property="og:type" content="website"><meta property="og:image" content="https://cosco.kr/break-club.jpg">
+<meta property="og:image:alt" content="Coffee. Soda. Cookie. COSCO.KR"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="smile.svg"><link rel="preload" as="image" href="trio.webp">
+<link rel="stylesheet" href="style.css"><script src="club.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="parcel" viewBox="0 0 24 24"><path d="m2 6 10-4 10 4v12l-10 4-10-4ZM2 6l10 4 10-4m-10 4v12M7 4l10 4v5"/></symbol>
+ <symbol id="film" viewBox="0 0 24 24"><path d="M6 3 21 12 6 21Z" fill="currentColor"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m3 13 6 6L21 5"/></symbol>
+ <symbol id="paper" viewBox="0 0 24 24"><rect x="7" y="7" width="14" height="15" rx="3"/><path d="M16 7V5Q16 2 13 2H5Q2 2 2 5v9q0 3 3 3h2"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6h6"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+</svg>
+<header>
+ <div class="wrap nav">
+ <a class="brand" href="#top"><img src="mark.svg" alt="COSCO.KR"></a>
+ <nav id="menu"><a href="#inside" data-en="Inside the box">박스 구성</a><a href="#break" data-en="3 pm invite">3시 초대장</a><a href="#faq" data-en="FAQ">자주 묻는 질문</a></nav>
+ <div class="actions"><button type="button" id="lang" aria-label="Switch to English">EN</button><a class="btn black compact" href="#team"><svg class="icon"><use href="#parcel"/></svg><span data-en="Team price">단체 견적</span></a><button type="button" id="hamb" aria-label="메뉴" aria-controls="menu" aria-expanded="false"><i></i><i></i></button></div>
+ </div>
+</header>
+<main>
+ <section class="hero wrap">
+ <h1 aria-label="Coffee. Soda. Cookie."><span><img src="coffee.svg" alt="Coffee."></span><span><img src="soda.svg" alt="Soda."><img class="face" alt="" src="smile.svg"></span><span><img src="cookie.svg" alt="Cookie."></span></h1>
+ <div class="visual"><div class="drift"><img class="mascots" src="trio.webp" fetchpriority="high" width="1254" height="1254" alt="커피, 사과 소다, 초코 쿠키 캐릭터가 담긴 COSCO 박스" data-alt="A coffee, soda and chocolate chip cookie popping out of a COSCO box"></div></div>
+ <div class="pitch"><p data-en="One box, two breaks. Morning drip coffee, then fizzy apple soda and a cookie at 3.">한 박스에 두 번의 휴식.<br>아침엔 커피, 오후 3시엔 사과 소다와 쿠키!</p>
+ <div class="cta"><a class="btn red" href="#inside" data-en="Open the box">박스 열어보기</a><button type="button" id="watch"><span class="play"><svg class="icon"><use href="#film"/></svg></span><span data-en="Watch 15s">15초 영상</span></button></div></div>
+ </section>
+ <div class="tape"><div class="loop" aria-hidden="true"></div><button id="motion" type="button" aria-label="움직임 멈추기"><i></i><i></i></button></div>
+ <section id="inside" class="paper">
+ <div class="wrap split">
+ <figure><div class="photo"><img src="morning.webp" width="1536" height="1024" loading="lazy" alt="커피 한 잔과 사과 소다, 초코칩 쿠키를 책상에 차려 놓은 예시" data-alt="A desk set with coffee, apple soda and a chocolate chip cookie"><div class="lid" aria-hidden="true"><i></i><i></i><img src="mark.svg" alt=""></div></div><figcaption data-en="Concept image. Apple, dishes and ice are styling props.">연출 이미지예요. 사과, 식기, 얼음은 구성품에 포함되지 않아요.</figcaption></figure>
+ <div class="story"><h2 data-en="Two breaks. One box.">하루 두 번,<br>책상이 카페로.</h2>
+ <div class="times"><button type="button" aria-pressed="true" data-time="0">9 AM</button><button type="button" aria-pressed="false" data-time="1">3 PM</button></div>
+ <div class="scenes" aria-live="polite"><div><h3 data-en="Morning drip coffee">오전 9시, 드립백 커피</h3><p data-en="Hang the drip bag over your mug. Pour hot water slowly, following the pack. Save the apple juice, sparkling water and cookie for later.">머그컵에 드립백 하나를 걸고 포장지에 적힌 대로 뜨거운 물을 천천히 부어 주세요. 사과즙과 탄산수, 쿠키는 세 시까지 아껴 두세요.</p></div>
+ <div hidden><h3 data-en="Apple fizz &amp; a chocolate chip cookie">오후 3시, 사과 소다와 초코칩 쿠키</h3><p data-en="Pour the 100 mL apple juice into a clean 400 mL mug. Slowly add 190 mL of sparkling water. Snap the cookie in two and take five.">깨끗한 400mL 머그컵에 사과즙 100mL를 붓고 탄산수 190mL를 천천히 더해요. 쿠키를 반으로 쪼개고, 딱 5분만 같이 쉬어요.</p></div></div>
+ <a class="underline" href="#team" data-en="Check my team’s price">우리 팀 가격 확인하기</a></div>
+ </div>
+ </section>
+ <section id="break"><div class="wrap split">
+ <div class="invite"><h2 data-en="Take five at three.">오후 3시,<br>회의 말고 쿠키.</h2><p data-en="Choose a line and share a five-minute break with your team. No sign-up needed.">초대 문구를 골라 팀 채팅방에 보내 보세요. 가입 없이 5분 휴식 약속을 만들 수 있어요.</p>
+ <div id="options"><button type="button" aria-pressed="true" data-en="Skip the slides">회의 대신</button><button type="button" aria-pressed="false" data-en="Thank you">고마운 팀에게</button><button type="button" aria-pressed="false" data-en="Big day">마감 직전</button></div>
+ <div class="cta"><button class="btn black" type="button" id="cardSave" data-en="Save invite">초대장 저장</button><button type="button" class="underline" id="share" data-en="Share">공유하기</button></div>
+ <div class="status" role="status" id="cardStatus"></div></div>
+ <div class="cardWrap"><canvas id="card" width="1080" height="1080" role="img" aria-label="오후 3시 간식 초대장"></canvas></div>
+ </div></section>
+ <section id="team"><div class="wrap split">
+ <div><h2 data-en="What’s the team total?">우리 팀은<br>얼마일까요?</h2><p data-en="Planned for Chungju offices. 10–50 individual boxes to one address, with one morning handoff. The pilot is still in preparation.">충주 사무실 한 곳으로 아침에 한 번, 인원수에 맞춰 1인용 박스 10~50개를 배송할 예정이에요.</p><p class="tag" data-en="Preview only · No orders or payments">출시 준비 중 · 주문 및 결제 불가</p></div>
+ <div class="bill"><div class="billtop"><img src="mark.svg" alt="COSCO"><span data-en="Team estimate">팀 간식 예상 견적</span></div>
+ <div class="number"><label for="qty" data-en="People">인원</label><div class="step"><button type="button" aria-label="한 명 빼기" id="less">−</button><input type="number" inputmode="numeric" min="10" max="50" step="1" value="10" id="qty"><button type="button" aria-label="한 명 더하기" id="more">+</button></div></div>
+ <input id="scale" type="range" aria-label="팀 인원" min="10" max="50" value="10">
+ <div class="math"><span data-en="One box per person">1인 1박스</span><b id="formula"></b></div>
+ <div class="math"><span data-en="One Chungju stop">충주 한 곳 배송</span><b data-en="Included">포함</b></div>
+ <div class="total"><b data-en="Estimate">예상 합계</b><output for="qty scale" id="sum" aria-live="polite"></output></div>
+ <div class="cta"><button class="btn red" type="button" id="copy"><svg class="icon"><use href="#paper"/></svg><span data-en="Copy estimate">견적 복사</span></button><a class="underline" id="email"><svg class="icon"><use href="#mail"/></svg><span data-en="Draft email">문의 메일 작성</span></a></div>
+ <p class="status" id="notice" role="status"></p></div>
+ </div></section>
+ <section class="paper" id="faq"><div class="wrap split">
+ <h2 data-en="Good to know">궁금한 점</h2>
+ <div class="faqs">
+ <details><summary data-en="What comes in each box?">한 박스에 뭐가 들어 있나요?</summary><p data-en="The proposed set has one coffee drip bag, a 100 mL apple juice pouch, 190 mL sparkling water and a 40 g chocolate chip cookie. Suppliers may change after tasting.">드립백 커피 1개, 사과즙 100mL 1포, 탄산수 190mL 1캔, 초코칩 쿠키 40g 1개로 준비 중이에요. 시식 결과에 따라 구성은 달라질 수 있어요.</p></details>
+ <details><summary data-en="Does the office need equipment?">사무실에 뭘 준비해야 하나요?</summary><p data-en="A clean, heat-safe 400 mL mug per person and hot water are enough. The coffee needs no machine. Rinse the mug before making the soda.">한 사람당 뜨거운 물을 담을 수 있는 400mL 머그컵과 온수만 있으면 돼요. 커피 머신은 필요 없어요. 소다를 만들기 전에 컵을 씻어 주세요.</p></details>
+ <details><summary data-en="What about allergies and caffeine?">알레르기와 카페인 정보는요?</summary><p data-en="The coffee contains caffeine. Ingredients and allergens will depend on the final suppliers. Check each label before tasting. We cannot promise an allergen-free set.">커피에는 카페인이 들어 있어요. 원재료와 알레르기 유발 성분은 제품 선정 후 안내할 예정이에요. 드시기 전 개별 제품 표시를 확인해 주세요. 알레르기 성분이 없다고 보장할 수는 없어요.</p></details>
+ <details><summary data-en="Can I order now?">지금 바로 주문할 수 있나요?</summary><p data-en="This is a preview. You can save an invitation or draft an inquiry. The price is provisional, and no reservation or payment is taken.">지금은 미리보기 단계예요. 초대장 저장과 예상 견적 복사, 문의 메일 작성이 가능해요. 가격은 확정 전이며 예약이나 결제는 진행되지 않아요.</p></details>
+ </div></div></section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="mark.svg" alt="COSCO.KR"></a><b>Coffee. Soda. Cookie.</b><a href="mailto:hello@cosco.kr">hello@cosco.kr</a></div></footer>
+<dialog id="movie" aria-label="COSCO 15초 영상"><button id="close" type="button" aria-label="닫기">×</button><video playsinline controls preload="none" poster="poster.jpg" src="reel.mp4" aria-label="아침 드립백 커피와 오후 3시 사과 소다, 쿠키를 소개하는 영상. 대사 없이 음악과 자막으로 구성됩니다."></video></dialog>
+</body></html>
